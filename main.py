@@ -10,6 +10,7 @@ root.title("Today's Featured Content on Wikipedia")
 
 url = 'https://en.wikipedia.org/wiki/Main_Page'
 
+# Wikimedia requires a User-Agent header:
 # https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy
 headers = {'User-Agent': 'LearningProject/0.1 (https://github.com/ibrahimsasln/visual-programming-project)'}
 response = requests.get(url, headers=headers)
@@ -55,7 +56,7 @@ def get_todays_picture():
     todays_picture_container = soup.find("div", id="mp-tfp")
     todays_picture_text = todays_picture_container.find("p").get_text() # gets only paragraph
 
-    img_url = "https:" + todays_picture_container.find("img").get("src") # gets src attribute from img and add https to begin of src
+    img_url = "https:" + todays_picture_container.find("img").get("src") # gets src attribute from img and adds https to beginnig of src
     img_data = requests.get(img_url, headers=headers).content # returns binary data for image
     img = ImageTk.PhotoImage(data=img_data, master=page4)
 
