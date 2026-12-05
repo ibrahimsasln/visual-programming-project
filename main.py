@@ -45,8 +45,8 @@ def get_in_the_news():
     in_the_news_container = soup.find("div", id="mp-itn")
     in_the_news_text = in_the_news_container.find("ul").get_text() # gets only list
         
-    did_you_know_label = tk.Label(page3, text=in_the_news_text, wraplength=800, justify="left", font=("Arial", 20))
-    did_you_know_label.pack()
+    in_the_news_label = tk.Label(page3, text=in_the_news_text, wraplength=800, justify="left", font=("Arial", 20))
+    in_the_news_label.pack()
     
     page3.mainloop()
 
@@ -60,8 +60,8 @@ def get_todays_picture():
     img_data = requests.get(img_url, headers=headers).content # returns binary data for image
     img = ImageTk.PhotoImage(data=img_data, master=page4)
 
-    did_you_know_label = tk.Label(page4, text=todays_picture_text, wraplength=800, justify="left", font=("Arial", 20), image= img, compound="top")
-    did_you_know_label.pack()
+    todays_picture_label = tk.Label(page4, text=todays_picture_text, wraplength=800, justify="left", font=("Arial", 20), image= img, compound="top")
+    todays_picture_label.pack()
 
     page4.mainloop()
 
