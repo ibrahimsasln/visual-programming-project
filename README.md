@@ -15,4 +15,4 @@ https://requests.readthedocs.io/en/latest/user/quickstart/
 
 https://pillow.readthedocs.io/en/stable/reference/ImageTk.html
 
-Web Scraping Presentation from Asst. Prof. Mohanad Alayedi
+Web Scraping lecture slides, Asst. Prof. Mohanad Alayedi
