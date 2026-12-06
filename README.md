@@ -1,3 +1,11 @@
+## Installations:
+1. Extract the zip
+2. Open folder with code editor or terminal
+3. python -m venv .venv (create virtual environment)
+4. .venv\Scripts\activate (activate it)
+5. pip install -r requirements.txt
+6. python main.py (run python file)
+
 ## References:
 https://www.geeksforgeeks.org/python/python-gui-tkinter/
 
@@ -18,5 +26,7 @@ https://pillow.readthedocs.io/en/stable/reference/ImageTk.html
 https://stackoverflow.com/questions/3704568/tkinter-button-command-activates-upon-running-program
 
 https://stackoverflow.com/questions/8269096/why-is-button-parameter-command-executed-when-declared
+
+Graphical User Interface Part I, Part II lecture slides, Asst. Prof. Mohanad Alayedi
 
 Web Scraping lecture slides, Asst. Prof. Mohanad Alayedi
