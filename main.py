@@ -48,7 +48,7 @@ def get_todays_picture():
 
     page.mainloop()
 
-def get_table(): # wikipedia page numbers by language
+def get_table(): # wikipedia page count by language
     page = tk.Tk()
     page.geometry("1080x740")
 
@@ -66,7 +66,7 @@ def get_table(): # wikipedia page numbers by language
     listbox = tk.Listbox(page, font=("Courier", 20)) # used courier font for line up
     listbox.pack(fill="both", expand=True)
 
-    listbox.insert(tk.END, f"{'Language':<45}{'Articles'}")
+    listbox.insert(tk.END, f"{'Language':<45}{'Articles Count'}")
     for language, articles in data:
         listbox.insert(tk.END, f"{language:<45}{articles}")
 
