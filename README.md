@@ -15,4 +15,8 @@ https://requests.readthedocs.io/en/latest/user/quickstart/
 
 https://pillow.readthedocs.io/en/stable/reference/ImageTk.html
 
+https://stackoverflow.com/questions/3704568/tkinter-button-command-activates-upon-running-program
+
+https://stackoverflow.com/questions/8269096/why-is-button-parameter-command-executed-when-declared
+
 Web Scraping lecture slides, Asst. Prof. Mohanad Alayedi
