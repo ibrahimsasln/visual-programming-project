@@ -27,6 +27,8 @@ https://stackoverflow.com/questions/3704568/tkinter-button-command-activates-upo
 
 https://stackoverflow.com/questions/8269096/why-is-button-parameter-command-executed-when-declared
 
+https://www.w3schools.com/python/pandas/pandas_getting_started.asp
+
 https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html
 
 https://www.w3schools.com/python/matplotlib_pie_charts.asp

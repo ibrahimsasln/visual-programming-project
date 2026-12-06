@@ -3,6 +3,8 @@ import requests
 import tkinter as tk
 from tkinter import ttk
 from PIL import ImageTk
+import matplotlib.pyplot as plt
+import pandas as pd
 
 root = tk.Tk()
 root.geometry("640x360")
@@ -52,23 +54,35 @@ def get_table(): # wikipedia article count by language
     page = tk.Tk()
     page.geometry("1080x740")
 
+
     table = soup_table.find("table", class_="wikitable")
     data = []
 
     for row in table.find_all("tr")[1:]:
         cells = row.find_all("td")
         language = cells[2].get_text()
-        articles = cells[5].get_text()
+        articles = int(cells[5].get_text().replace(",", "")) # int() can't parse ","
         data.append((language, articles))
 
     data.sort()
+    data_frame = pd.DataFrame(data, columns=["language", "articles"])
 
+    def get_pie_chart():
+        top10 = data_frame.nlargest(10, "articles").set_index("language")
+        top10.plot.pie(y="articles", legend=False)
+        plt.show()
+
+    pie_chart_button = ttk.Button(page, text="Pie Chart for Top 10", command=get_pie_chart)
+    pie_chart_button.pack(pady=15)
+    
     listbox = tk.Listbox(page, font=("Courier", 20)) # used courier font for line up
     listbox.pack(fill="both", expand=True)
 
     listbox.insert(tk.END, f"{'Language':<45}{'Article Count'}")
     for language, articles in data:
         listbox.insert(tk.END, f"{language:<45}{articles}")
+
+    
 
     page.mainloop()
 
