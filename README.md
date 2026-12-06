@@ -27,6 +27,8 @@ https://stackoverflow.com/questions/3704568/tkinter-button-command-activates-upo
 
 https://stackoverflow.com/questions/8269096/why-is-button-parameter-command-executed-when-declared
 
-Graphical User Interface Part I, Part II lecture slides, Asst. Prof. Mohanad Alayedi
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html
 
-Web Scraping lecture slides, Asst. Prof. Mohanad Alayedi
+https://www.w3schools.com/python/matplotlib_pie_charts.asp
+
+Graphical User Interface Part I, Part II, Web Scraping lecture slides, Asst. Prof. Mohanad Alayedi
